@@ -4,6 +4,7 @@ Below is the write up for this final project.
 
 
 Final Project: Jumping Bean
+
 Created by: Tristram N., Tiffany F., Dan E.
 
 	The final project that had to be tackled was one which involved real-world application of data structures and Java programming. A computer game had to be designed using Java, Swing, GUI’s, and data structures. The computer game cannot crash upon any form of error (i.e. illegal keystrokes). To accomplish this feat, we designed a Jumping Bean computer game using all of these components. As for the data structure, we implemented a double array to handle the buildings’ dimensions. In order to prevent the game from crashing, we used exception handling in Java. The game code consists of multiple classes containing JFrames, JPanels, and the coding for the graphics and the desired actions. Our original approach consisted of using more data structures, but, throughout the time spent working on the program, it was soon realized that it was much simpler not to randomly call the buildings from a queue and instead, simply store their dimensions in a double array.
